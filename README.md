@@ -8,15 +8,15 @@ What I care about most now is **AI reliability**: evals, tracing and feedback lo
 
 ### Projects
 
-**[deck-lab](https://github.com/lavanyakonda-developer/deck-lab)** · [Live demo](https://deck-lab-vert.vercel.app/)
-An AI presentation builder that edits slides with tool calls instead of regenerating the whole deck. I built an eval suite for it and used the results to guide fixes, which took the edit pass rate from 88% to 97%.
+**[deck-lab](https://github.com/lavanyakonda-developer/deck-lab)** · [Live demo](https://deck-lab-vert.vercel.app/)<br/>
+An AI presentation builder that edits slides with tool calls instead of regenerating the whole deck. I built an eval suite for it and used the results to guide fixes, which took the edit pass rate from 88% to 97%.<br/>
 *Stack: TypeScript, React, OpenAI API (tool calling), Zod, Vercel*
 
-**[doc-intelligence](https://github.com/lavanyakonda-developer/doc-intelligence)** · [Live demo](https://lavanyakonda-developer.github.io/doc-intelligence/)
-Turns legal contracts (CUAD) into structured JSON. Each field is scored with precision/recall evals, and runs are traced in Arize Phoenix.
+**[doc-intelligence](https://github.com/lavanyakonda-developer/doc-intelligence)** · [Live demo](https://lavanyakonda-developer.github.io/doc-intelligence/)<br/>
+Turns legal contracts (CUAD) into structured JSON. Each field is scored with precision/recall evals, and runs are traced in Arize Phoenix.<br/>
 *Stack: Python, FastAPI, Docker, Arize Phoenix, GitHub Pages*
 
-**Enterprise search** · 🚧 *Ongoing*
+**Enterprise search** · 🚧 *Ongoing*<br/>
 A RAG search system over company documents, measured on the EnterpriseRAG-Bench benchmark.
 
 ### Stack
