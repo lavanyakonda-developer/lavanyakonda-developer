@@ -10,14 +10,15 @@ What I care about most now is **AI reliability**: evals, tracing and feedback lo
 
 **[deck-lab](https://github.com/lavanyakonda-developer/deck-lab)** · [Live demo](https://deck-lab-vert.vercel.app/)<br/>
 An AI presentation builder that edits slides with tool calls instead of regenerating the whole deck. I built an eval suite for it and used the results to guide fixes, which took the edit pass rate from 88% to 97%.<br/>
-*Stack: TypeScript, React, OpenAI API (tool calling), Zod, Vercel*
+_Stack: TypeScript, React, OpenAI API (tool calling), Zod, Vercel_
 
 **[doc-intelligence](https://github.com/lavanyakonda-developer/doc-intelligence)** · [Live demo](https://lavanyakonda-developer.github.io/doc-intelligence/)<br/>
 Turns legal contracts (CUAD) into structured JSON. Each field is scored with precision/recall evals, and runs are traced in Arize Phoenix.<br/>
-*Stack: Python, FastAPI, Docker, Arize Phoenix, GitHub Pages*
+_Stack: Python, FastAPI, Docker, Arize Phoenix, GitHub Pages_
 
-**Enterprise search** · 🚧 *Ongoing*<br/>
-A RAG search system over company documents, measured on the EnterpriseRAG-Bench benchmark.
+**Enterprise search** · 🚧 _Ongoing_<br/>
+Question answering over a fictional company's Slack, email, Jira, Drive and five other sources (EnterpriseRAG-Bench). It combines keyword and semantic search, reranks the results, and every claim in an answer cites its source passage. Each design choice was picked by running evals.<br/>
+_Stack: Python, FastAPI, Qdrant, BGE embeddings + reranker, Llama 3.1 (Ollama), React, Arize Phoenix, Docker_
 
 ### Stack
 
