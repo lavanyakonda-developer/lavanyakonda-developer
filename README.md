@@ -1,6 +1,6 @@
 ## Hi, I'm Lavanya 👋
 
-I'm a software engineer from India, moving into **AI engineering**. I've spent 6 years as a full-stack developer.
+I'm a software engineer from India, moving into AI engineering. I've spent 6 years as a full-stack developer.
 
 At **New Relic** I work on observability and distributed tracing, helping engineers follow requests across services and find the slow or failing step among millions of traces.
 
